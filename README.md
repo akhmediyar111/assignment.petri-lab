@@ -45,3 +45,7 @@ At first, the program did not compile because some Java file names did not match
 ## 5. AI use
 
 I used ChatGPT to understand Java concepts, review assignment requirements, and help identify errors. I used it for explanations and guidance while working on the Microbe, PetriDish, Main, PetriTests, and project documentation. I reviewed and tested the code myself.
+
+## Project structure
+
+The project contains four Java files: Microbe, PetriDish, Main, and PetriTests. The documentation folder contains the UML class diagram and program screenshots.
