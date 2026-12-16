@@ -49,3 +49,7 @@ I used ChatGPT to understand Java concepts, review assignment requirements, and 
 ## Project structure
 
 The project contains four Java files: Microbe, PetriDish, Main, and PetriTests. The documentation folder contains the UML class diagram and program screenshots.
+
+## Test results
+
+All 24 tests passed successfully. No test failures were found.
